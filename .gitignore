@@ -2,3 +2,7 @@
 docs/.DS_Store
 docs/superpowers/.DS_Store
 .worktrees/
+node_modules
+dist
+.npm-cache
+*.local
