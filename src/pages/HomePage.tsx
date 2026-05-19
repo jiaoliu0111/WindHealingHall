@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import AmbientSound from '../components/AmbientSound';
 import ArticleCard from '../components/ArticleCard';
 import HeroParticles from '../components/HeroParticles';
 import NewsletterForm from '../components/NewsletterForm';
@@ -40,6 +41,7 @@ export default function HomePage() {
             <a href="#today-note" className="button button--secondary">
               查看今日风信
             </a>
+            <AmbientSound />
           </div>
         </div>
         <div className="hero__art" aria-label="木桌、草药、茶杯、窗外田野的原创乡野插画">

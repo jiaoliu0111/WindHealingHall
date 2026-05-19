@@ -180,6 +180,39 @@ a {
   background: rgba(255, 255, 255, 0.62);
 }
 
+.button--sound {
+  background: #f3d6b4;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+}
+
+.ambient-sound {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.ambient-sound__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: rgba(47, 70, 55, 0.78);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ambient-sound__status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  box-shadow: 0 0 0 5px rgba(201, 121, 74, 0.13);
+}
+
 .hero__art {
   position: relative;
   min-width: 0;
@@ -825,6 +858,11 @@ a {
 
   .hero__subtitle {
     font-size: 22px !important;
+  }
+
+  .ambient-sound {
+    width: 100%;
+    flex-wrap: wrap;
   }
 
   .today-note,
