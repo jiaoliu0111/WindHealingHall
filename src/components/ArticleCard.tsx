@@ -16,7 +16,7 @@ export default function ArticleCard({ article, featured = false }: ArticleCardPr
         <span>{article.imageTone}</span>
       </div>
       <div className="article-card__body">
-        <p className="eyebrow">{category?.name}</p>
+        <p className="eyebrow">{category ? `栏目 · ${category.name}` : '栏目'}</p>
         <h3>
           <Link to={`/articles/${article.slug}`}>{article.title}</Link>
         </h3>
