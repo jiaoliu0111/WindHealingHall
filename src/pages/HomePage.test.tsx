@@ -10,6 +10,7 @@ describe('HomePage', () => {
     expect(screen.getByText('今日风信')).toBeInTheDocument();
     expect(screen.getByText('睡眠木屋')).toBeInTheDocument();
     expect(screen.getByText('3 分钟呼吸计时器')).toBeInTheDocument();
+    expect(screen.getByLabelText('首页雪粒子动效')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '订阅' })).toBeInTheDocument();
   });
 });

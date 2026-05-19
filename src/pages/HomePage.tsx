@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import ArticleCard from '../components/ArticleCard';
+import HeroParticles from '../components/HeroParticles';
 import NewsletterForm from '../components/NewsletterForm';
 import SectionHeading from '../components/SectionHeading';
 import { articles, categories, todayNote } from '../data/editorial';
@@ -44,6 +45,7 @@ export default function HomePage() {
         <div className="hero__art" aria-label="木桌、草药、茶杯、窗外田野的原创乡野插画">
           <div className="hero__window" />
           <div className="hero__field" />
+          <HeroParticles />
           <div className="hero__table">
             <span className="hero__cup" />
             <span className="hero__notebook" />
