@@ -540,6 +540,113 @@ a {
   margin-top: 54px;
 }
 
+.tools-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.tools-intro {
+  grid-column: 1 / -1;
+  max-width: 680px;
+}
+
+.tools-intro h1 {
+  margin: 0 0 12px;
+  font-size: clamp(42px, 6vw, 72px);
+  letter-spacing: 0;
+}
+
+.tool-panel {
+  border: 1px solid rgba(47, 70, 55, 0.14);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.62);
+  padding: 22px;
+}
+
+.tool-panel--breath {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 22px;
+  align-items: center;
+  grid-column: 1 / -1;
+  background: rgba(239, 226, 195, 0.58);
+}
+
+.breath-orb {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, var(--linen) 0 38%, transparent 39%),
+    var(--sage);
+  box-shadow: 0 0 0 18px rgba(143, 175, 138, 0.14);
+}
+
+.breath-orb--active {
+  animation: breathe 6s ease-in-out infinite;
+}
+
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tool-actions button {
+  border: 1px solid rgba(47, 70, 55, 0.18);
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  padding: 10px 14px;
+}
+
+.tool-actions button + button {
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--ink);
+}
+
+.sound-list {
+  display: grid;
+  gap: 12px;
+}
+
+.sound-list label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.mood-note label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.mood-note textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid rgba(47, 70, 55, 0.18);
+  border-radius: 8px;
+  background: var(--linen);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.7;
+  padding: 12px;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(0.88);
+  }
+  50% {
+    transform: scale(1);
+  }
+}
+
 .newsletter-form {
   border: 1px solid rgba(47, 70, 55, 0.14);
   border-radius: 8px;
@@ -636,6 +743,11 @@ a {
     position: static;
   }
 
+  .tools-layout,
+  .tool-panel--breath {
+    grid-template-columns: 1fr;
+  }
+
   .site-header,
   .site-footer {
     align-items: flex-start;
@@ -648,5 +760,15 @@ a {
 
   .newsletter-form div {
     flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
   }
 }
